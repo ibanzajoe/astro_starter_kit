@@ -1,0 +1,9 @@
+---
+const { className } = Astro.props;
+
+const componentClass = `max-w-screen-2xl mx-auto px-12 ${className}`
+---
+
+<div class={componentClass}>
+    <slot />
+</div>

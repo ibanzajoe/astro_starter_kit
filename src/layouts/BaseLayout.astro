@@ -1,0 +1,29 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import PageWrapper from '../components/utility/PageWrapper.astro';
+import Sidebar from '../components/admin/Sidebar.astro';
+import '../styles/global.css';
+const { pageTitle } = Astro.props;
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <Header />
+    <PageWrapper className="min-h-[calc(100vh-64px)] flex py-8 px-6">
+      <div class="flex-1 overflow-x-hidden transition-all duration-300 ease-in-out">     
+        <slot />
+      </div>
+    </PageWrapper>
+    <Footer />
+    <script>
+      import "../scripts/menu.js";
+    </script>
+  </body>
+</html>
