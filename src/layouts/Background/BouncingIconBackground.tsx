@@ -22,8 +22,6 @@ const MAX_SIZE = 50; // Maximum icon size (pixels)
 
 const getRandomValue = (min: number, max: number) => Math.random() * (max - min) + min;
 
-console.log('ra react: ', FaReact);
-
 const FloatingIconsBackground = () => {
   const [icons, setIcons] = useState([]);
 
